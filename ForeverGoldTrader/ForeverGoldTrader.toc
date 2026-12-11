@@ -1,0 +1,22 @@
+## Title: Forever Gold Trader
+## Notes: Lokaler Release-Candidate; Client-APIs weiterhin nicht zur Laufzeit verifiziert
+## Version: 0.1.0-rc.29
+## Interface: 16001
+## SavedVariables: ForeverGoldTraderDB, ForeverGoldTraderDiagnostics
+Compat.lua
+Settings.lua
+Diagnostics.lua
+UI.lua
+CharacterSnapshot.lua
+Currency.lua
+Budget.lua
+ManualTrade.lua
+Economics.lua
+TradeBookData.lua
+QuickBuy.lua
+BudgetPanel.lua
+Watchlist.lua
+ManualScenarios.lua
+TradeBook.lua
+MainPanel.lua
+Core.lua
