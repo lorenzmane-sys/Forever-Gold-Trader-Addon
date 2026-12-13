@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "repository": "lorenzmane-sys/Forever-Gold-Trader-Addon",
+  "version": "0.1.0-rc.29-test.2",
+  "profile": "local-restricted-review-only-v1",
+  "classification": "restricted technical test preview",
+  "release_status": "published-for-explicitly-approved-technical-test",
+  "private_source_commit": "66c35c7efdcdaf069927f63d1d47781d5425d718",
+  "public_source_commit": "1b9e54547f5624669b02f99c4f16be37f2d73b41",
+  "package_path": "technical-test/0.1.0-rc.29-test.2",
+  "archive_filename": "Forever-Gold-Trader-technical-test-0.1.0-rc.29-test.2.zip",
+  "archive_sha256": "1fdd2837db3df9f5673c01a6c2b7f278cd6fd7e074eaab68e80324b4da1810c8",
+  "interface": 16001,
+  "target_client": {
+    "version": "1.60.1",
+    "build": "71346",
+    "interface": 16001
+  },
+  "runtime_api_compatibility": "unverified",
+  "installation_approved": false,
+  "regular_use_approved": false,
+  "files": [
+    {
+      "path": "Budget.lua",
+      "sha256": "f13c7f4ace39629fb732ffdb88d87b78cef04c757548a983b0fd2fa94759c900",
+      "size": 3694
+    },
+    {
+      "path": "BudgetPanel.lua",
+      "sha256": "8f97b8309c1dae0725e6d052d20e52ed36f3c89224896826c0154e4d09aee9e2",
+      "size": 3650
+    },
+    {
+      "path": "Compat.lua",
+      "sha256": "ecc74cf8e094386396e95f7031cd6a3fc2dd17f38d2c2e1f06e23656e788ec13",
+      "size": 2666
+    },
+    {
+      "path": "Core.lua",
+      "sha256": "e290015a028835f78cf0a67a0b4176d20efed860176c099ca618d6a7713e441b",
+      "size": 605
+    },
+    {
+      "path": "Currency.lua",
+      "sha256": "cc95e65d0d9e9fa21b6a77edb312244bae6da5b7d6509a07230c3053d5845aa0",
+      "size": 437
+    },
+    {
+      "path": "Diagnostics.lua",
+      "sha256": "864e0609e3a4dcd18010f4b0504fe12278a506bfaf724636e827ff8a8c06ab3f",
+      "size": 6505
+    },
+    {
+      "path": "Economics.lua",
+      "sha256": "fcb56690ae10f3651b4d069e3c12198c7a500fe164c9973d0331259181ac040f",
+      "size": 6059
+    },
+    {
+      "path": "ForeverGoldTrader.toc",
+      "sha256": "90c4da61cc8a6455c6dd8b747dee875563e617077e5f1cad6260265560bb3ad8",
+      "size": 407
+    },
+    {
+      "path": "MainPanel.lua",
+      "sha256": "eb2ecdb252dd9f32a2351ba5e2cb1b628ea4ed5d847f078b3458770e21ae97ee",
+      "size": 5757
+    },
+    {
+      "path": "ManualScenarios.lua",
+      "sha256": "2da40eca74631dc09985e419141c63c9166c855352b016b78f47cf7e2094461b",
+      "size": 16272
+    },
+    {
+      "path": "ManualTrade.lua",
+      "sha256": "c12812826785937f21680d99bb37694a6725b6ab1fbf8c5c0a037d3d833edfad",
+      "size": 3442
+    },
+    {
+      "path": "QuickBuy.lua",
+      "sha256": "c6e6fe5b2b2fbff029213450600755521f8879c0810be09041be03d5d88ce8f8",
+      "size": 15131
+    },
+    {
+      "path": "Settings.lua",
+      "sha256": "afb1f5227e131d673b2a32bd026da68a62f5b6f1c4f04b31e084093a61b5ec8c",
+      "size": 6437
+    },
+    {
+      "path": "UI.lua",
+      "sha256": "4ef20dbcbbc2b01f191806e46cc81be2618fe86b97226e5c7d6646c7d943f827",
+      "size": 17681
+    },
+    {
+      "path": "fgt-package.json",
+      "sha256": "36c6f4f8c8cec77525f64ad161648f48fc2b0f3dec85fe18227b141aa0f5cbf1",
+      "size": 5600
+    }
+  ],
+  "private_restricted_source_digest": "bc9c27edb22c7e057013e628bb49fe9981fd27933d323024a0caf26ee74eb822"
+}
