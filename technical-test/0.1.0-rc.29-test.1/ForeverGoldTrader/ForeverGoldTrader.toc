@@ -1,0 +1,18 @@
+## Title: Forever Gold Trader
+## Notes: Restricted technical test only; data capture and trading features disabled
+## Version: 0.1.0-rc.29-test.1
+## Interface: 16001
+## SavedVariables: FGTTechnicalTestDB, ForeverGoldTraderDiagnostics
+Compat.lua
+Settings.lua
+Diagnostics.lua
+UI.lua
+Currency.lua
+Budget.lua
+ManualTrade.lua
+Economics.lua
+QuickBuy.lua
+BudgetPanel.lua
+ManualScenarios.lua
+MainPanel.lua
+Core.lua
